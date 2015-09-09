@@ -29,7 +29,7 @@ cd data/cifar10, then run ./get_cifar10.sh.
 After the download is finished, cd examples/cifar10, run ./create_cifar10.sh; 
 + ImageNet data
 
-## Training. 
+## Model training 
 Under the directory CAFFEROOT/ choose the network you want to train, eg ./examples/imagenet/train_alexnet.sh
 
 ## Benchmark deploy time
