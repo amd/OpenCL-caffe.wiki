@@ -5,7 +5,7 @@ Welcome to the OpenCL-caffe wiki!
 ## Perquisite 
 * a. System: Ubuntu >=12.04 with AMD's GPU 
 * b. OpenCL runtime environment 
-* c. clBLAS: https://github.com/clMathLibraries/clBLAS
+* c. [clBLAS] (https://github.com/clMathLibraries/clBLAS)
 
 ##Caffe dependency
 The OpenCL caffe project is based on Berkeley's deep learning framework Caffe, so first need to install the dependency by following the Caffe's installation: http://caffe.berkeleyvision.org/installation.html, pay attention that CUDA SDK is also required because some *.cu files to be cleaned up are still in the project. And more information about Caffe can be found in the homepage;
