@@ -10,8 +10,6 @@ Welcome to the OpenCL-caffe wiki!
 ##Caffe dependency
 The OpenCL caffe project is based on Berkeley's deep learning framework Caffe, so first you need to install the dependencies by following Caffe's installation instructions at : http://caffe.berkeleyvision.org/installation.html, 
 
-NOTE: The CUDA SDK is required because some *.cu files  are still in the project (to be cleaned up)
-
 More information about CAFFE can be found at the CAFFE homepage <add link>
 
 ## Make instructions
