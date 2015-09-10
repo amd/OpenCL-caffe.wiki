@@ -12,6 +12,9 @@ The OpenCL caffe project is based on Berkeley's deep learning framework Caffe, s
 
 ## Make instructions
 Go to the root directory of OpenCL-Caffe (CAFFEROOT in the following) 
+
+    % cd $HOME
+    % git clone https://github.com/NVIDIA/DIGITS.git digits
     % mkdir build 
     % cd build
     % cmake .. 
