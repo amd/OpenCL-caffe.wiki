@@ -8,7 +8,7 @@ Welcome to the OpenCL-caffe wiki!
 * c. [clBLAS] (https://github.com/clMathLibraries/clBLAS)
 
 ##Caffe dependency
-The OpenCL caffe project is based on Berkeley's deep learning framework Caffe, so first you need to install the dependencies by following Caffe's installation instructions at : http://caffe.berkeleyvision.org/installation.html, 
+The OpenCL caffe project is based on Berkeley's deep learning framework Caffe (https://github.com/BVLC/caffe), so first you need to install the dependencies by following Caffe's installation instructions at http://caffe.berkeleyvision.org/installation.html. 
 
 More information about CAFFE can be found at the CAFFE homepage <add link>
 
