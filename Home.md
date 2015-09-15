@@ -14,7 +14,7 @@ More information about CAFFE can be found at the CAFFE homepage <add link>
 
 ## Make instructions
 Go to the root directory of OpenCL-Caffe (CAFFEROOT in the following) 
-
+    export CLBLAS_ROOT=/opt/clBLAS-2.3/ //this should point to your own clBLAS path
     mkdir build 
     cd build
     cmake .. 
