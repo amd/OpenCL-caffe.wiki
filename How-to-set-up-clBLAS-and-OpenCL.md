@@ -11,7 +11,9 @@ https://github.com/clMathLibraries/clBLAS
 First follow the wiki page of clBLAS: https://github.com/clMathLibraries/clBLAS/wiki to install all the dependencies
 
 If you have Hawaii, Bonaire or Tahiti device, to get optimal performance, please read the off-line compilation section (**clBLAS update notes 04/2015** in README.md ) carefully and do as the instructions told you. Taking Hawaii GPUs for example, you may install clBLAS like this 
+
 1. cd src & mkdir build & cd build
+
 2. cmake -DOCL_VERSION:STRING=2.0 -DOCL_OFFLINE_BUILD_HAWAII_KERNEL:BOOL=ON -DCMAKE_INSTALL_PATH:PATH=/opt/clBLAS2.x ..
 
 If some dependencies are not installed properly, you will get some errors in the cmake output such as libacml.so not found, in this case, just add the acml install path "export ACML_ROOT=/opt/acml5.3.1".
