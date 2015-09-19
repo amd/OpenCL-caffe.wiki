@@ -1,14 +1,14 @@
-#install OpenCL driver
+#Install OpenCL driver
 Visit AMD official website and download the package for your hardware and system. The website provides manual selection process of driver by providing information of your system.
 http://support.amd.com/en-us/download
 
-#install OpenCL APPSDK
+#Install OpenCL APPSDK
 Visit AMD official website and download the package for your system (linux 32-bit or 64-bit system).
 http://developer.amd.com/tools-and-sdks/opencl-zone/amd-accelerated-parallel-processing-app-sdk/#appsdkdownloads
 
 
 ***
-#install clBLAS
+#Install clBLAS
 The latest library can be found in https://github.com/clMathLibraries/clBLAS. First follow the wiki page of clBLAS https://github.com/clMathLibraries/clBLAS/wiki to install all the dependencies
 
 If you have Hawaii, Bonaire or Tahiti device, to get optimal performance, please read the off-line compilation section (**clBLAS update notes 04/2015** in README.md ) carefully and do as the instructions told you. Taking Hawaii GPUs for example, you may install clBLAS like this 
