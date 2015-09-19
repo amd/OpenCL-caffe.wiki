@@ -1,6 +1,9 @@
 #install OpenCL driver
+Visit AMD official website and download the package for your hardware and system. The website provides manual selection process of driver by providing information of your system.
+http://support.amd.com/en-us/download
 #install OpenCL APPSDK
-
+Visit AMD official website and download the package for your system (linux 32-bit or 64-bit system).
+http://developer.amd.com/tools-and-sdks/opencl-zone/amd-accelerated-parallel-processing-app-sdk/#appsdkdownloads
 #install clBLAS
 https://github.com/clMathLibraries/clBLAS
 following the instructions on the wiki page of clBLAS: https://github.com/clMathLibraries/clBLAS/wiki
