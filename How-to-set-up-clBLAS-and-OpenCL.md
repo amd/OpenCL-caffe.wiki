@@ -20,6 +20,6 @@ If you have Hawaii, Bonaire or Tahiti device, to get optimal performance, please
   If some dependencies are not installed properly, you will get some errors in the cmake output such as libacml.so not found, in this case, just set the environment variable like "export ACML_ROOT=/opt/acml5.3.1".
 Fix all the dependency problem until there is no complaint. 
 
-3.sudo make 
+3. sudo make 
 
-4.sudo make install 
+4. sudo make install 
