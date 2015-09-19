@@ -6,9 +6,11 @@ http://support.amd.com/en-us/download
 Visit AMD official website and download the package for your system (linux 32-bit or 64-bit system).
 http://developer.amd.com/tools-and-sdks/opencl-zone/amd-accelerated-parallel-processing-app-sdk/#appsdkdownloads
 
+
+***
 #install clBLAS
 https://github.com/clMathLibraries/clBLAS
-First follow the wiki page of clBLAS: https://github.com/clMathLibraries/clBLAS/wiki to install all the dependencies
+First follow the wiki page of clBLAS https://github.com/clMathLibraries/clBLAS/wiki to install all the dependencies
 
 If you have Hawaii, Bonaire or Tahiti device, to get optimal performance, please read the off-line compilation section (**clBLAS update notes 04/2015** in README.md ) carefully and do as the instructions told you. Taking Hawaii GPUs for example, you may install clBLAS like this 
 
