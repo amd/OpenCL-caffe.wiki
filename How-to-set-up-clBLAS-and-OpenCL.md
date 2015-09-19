@@ -14,11 +14,11 @@ If you have Hawaii, Bonaire or Tahiti device, to get optimal performance, please
 
 1. cd src & mkdir build & cd build
 
-2. cmake -DOCL_VERSION:STRING=2.0 -DOCL_OFFLINE_BUILD_HAWAII_KERNEL:BOOL=ON -DCMAKE_INSTALL_PATH:PATH=/opt/clBLAS2.x ..
+2. cmake  -DOCL_OFFLINE_BUILD_HAWAII_KERNEL:BOOL=ON -DCMAKE_INSTALL_PATH:PATH=/opt/clBLAS2.x  -DOCL_VERSION:STRING=2.0 ..
 
-If some dependencies are not installed properly, you will get some errors in the cmake output such as libacml.so not found, in this case, just add the acml install path "export ACML_ROOT=/opt/acml5.3.1".
+  If some dependencies are not installed properly, you will get some errors in the cmake output such as libacml.so not found, in this case, just set the environment variable like "export ACML_ROOT=/opt/acml5.3.1".
 Fix all the dependency problem until there is no complaint. 
 
-2.sudo make 
+3.sudo make 
 
-3.sudo make install 
+4.sudo make install 
