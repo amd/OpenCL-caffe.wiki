@@ -7,19 +7,28 @@ Welcome to the OpenCL-caffe wiki!
 * b. [OpenCL runtime environment](http://developer.amd.com/tools-and-sdks/opencl-zone) 
 * c. [clBLAS] (https://github.com/clMathLibraries/clBLAS)
 
+Please refer to the following page for instructions for step b & c. https://github.com/amd/OpenCL-caffe/wiki/How-to-set-up-clBLAS-and-OpenCL
+
 ##Caffe dependency
 The OpenCL caffe project is based on Berkeley's deep learning framework Caffe (https://github.com/BVLC/caffe), so first you need to install the dependencies by following Caffe's installation instructions at http://caffe.berkeleyvision.org/installation.html. 
 
 More information about CAFFE can be found at the CAFFE homepage <add link>
 
 ## Make instructions
-Go to the root directory of OpenCL-Caffe (CAFFEROOT in the following) 
-    export CLBLAS_ROOT=/opt/clBLAS-2.3/ //this should point to your own clBLAS path
-    mkdir build 
-    cd build
-    cmake .. 
-    make
-    make runtest //to run test
+Go to the root directory of OpenCL-Caffe (CAFFEROOT in the following):
+ 
+     export CLBLAS_ROOT=/opt/clBLAS-*/ //this should point to your own clBLAS path
+
+     export AMDAPPSDKROOT=/opt/AMDAPPSDK-*/ //this should point to your own AMDAPPSDK path
+
+     mkdir build 
+     cd build
+
+     cmake .. 
+
+     make
+
+     make runtest //to run test
 Note: for test runs, please reset the micron to zero: #define use_packing_scheme 0. This is to bypass the batched scheme in our implementation as caffe's unit tests are design for original pipeline without batched scheme.
 
 ## Log files
