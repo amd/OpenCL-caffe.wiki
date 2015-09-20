@@ -11,6 +11,12 @@ http://developer.amd.com/tools-and-sdks/opencl-zone/amd-accelerated-parallel-pro
 #Install clBLAS
 The latest library can be found in https://github.com/clMathLibraries/clBLAS. First follow the wiki page of clBLAS https://github.com/clMathLibraries/clBLAS/wiki to install all the dependencies.
 
+* [AMD APP SDK](http://developer.amd.com/tools-and-sdks/heterogeneous-computing/amd-accelerated-parallel-processing-app-sdk/)
+* [Boost]( http://www.boost.org/ )
+* [GoogleTest]( https://code.google.com/p/googletest/ )
+* [ACML]( http://developer.amd.com/tools-and-sdks/cpu-development/amd-core-math-library-acml/ )
+* [Python]( https://www.python.org/ )
+
 If you have Hawaii, Bonaire or Tahiti device, to get optimal performance, please read the off-line compilation section (**clBLAS update notes 04/2015** in README.md ) carefully and follow the instructions. Taking Hawaii GPUs for example, you may install clBLAS as the following:
 
 1. cd src & mkdir build & cd build
