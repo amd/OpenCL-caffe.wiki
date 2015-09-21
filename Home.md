@@ -2,7 +2,7 @@ Welcome to the OpenCL-caffe wiki!
 
 #OpenCL caffe Wiki
 
-## Prerequisite 
+## Prerequisites
 * a. System: Ubuntu >=12.04 with AMD's GPU 
 * b. [OpenCL runtime environment](http://developer.amd.com/tools-and-sdks/opencl-zone) 
 * c. [clBLAS] (https://github.com/clMathLibraries/clBLAS)
