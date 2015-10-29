@@ -64,6 +64,6 @@ On AMD Fuji GPUs, global_packing_N=32 demonstrates the best performance.
 ## Benchmark deployment time
  ./build/tools/caffe time -model=models/bvlc_alexnet/deploy.prototxt -gpu 0 
 
-NOTe: Timing info  it is not yet  accurate in this test case. 
+NOTE: Accurate timing info should be found in log/caffe.INFO 
 
 See log/caffe.INFO for timing.
