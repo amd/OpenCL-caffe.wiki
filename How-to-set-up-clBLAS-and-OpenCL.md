@@ -23,8 +23,9 @@ If you have Hawaii, Bonaire or Tahiti device, to get optimal performance, please
 
 2. cmake -DCMAKE_INSTALL_PATHATH=/opt/clBLAS2.7 -DOCL_VERSION TRING=2.0 -DCMAKE_BUILD_TYPE=Release -DPRECOMPILE_GEMM_PRECISION_SGEMM:BOOL=ON-DPRECOMPILE_GEMM_TRANS_NN:BOOL=ON -DPRECOMPILE_GEMM_TRANS_NT:BOOL=ON-DPRECOMPILE_GEMM_TRANS_TN:BOOL=ON -DPRECOMPILE_GEMM_TRANS_TT:BOOL=ON ..
 
-  note, it seems latest clBLAS (clBLAS2.7) install the binary under /usr/local instead of /opt/clBLAS2.7.
-
+  note1, it seems latest clBLAS (clBLAS2.7) install the binary under /usr/local instead of /opt/clBLAS2.7.
+  note2, please use ccmake to make it easier for the option selection.
+  
   If some dependencies are not installed properly, you will get some errors in the cmake output such as libacml.so not found, in this case, just set the environment variable, eg "export ACML_ROOT=/opt/acml5.3.1".
 Fix all the dependency problem until there is no complaint. 
 
